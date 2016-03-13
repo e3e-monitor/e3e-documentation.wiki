@@ -14,6 +14,6 @@ The version 1.0 of the DAQ node is composed of :
 ### Some ideas and leads to follow
 
 * Centralize data and metadata (timestamping, data quality) on the Raspberry Pi
-    * Link the GPS to the Pi via USB.
-* Make the communication layer independent from data acquisition -> GPS status, Magnetometer and Sound are only dispatched upon request from the Raspberry Pi after signal analysis. The timestamp must originate from the pi for more accuracy.
+    * Link the GPS to the Pi via USB or via i2c if supported.
+* Make the communication layer independent from data acquisition -> GPS status, Magnetometer and Sound are only dispatched upon request from the Raspberry Pi after signal analysis. The timestamp must originate from the pi for more accuracy, event metadata (gps, temperature, RTC) must be available at the time of collection for dispatch.
 
