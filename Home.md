@@ -8,6 +8,7 @@ The version 1.0 of the DAQ node is composed of :
     * A Sparkfun HMC5883 U [Magnetometer](Magnetometer) - communicating via i2c. -> https://www.sparkfun.com/products/10530
     * An Adafruit Ultimate [GPS] v.3.0 board - communicating via serial port (or optionally USB).
     * An XBEE shield broadcasting acquired data to all other nodes.
+    * A temperature sensor TMP36 - with an analogic output.
 * A Raspberry Pi v2, equipped with :
     * A Cirrus Logic audio card for sound acquisition and analysis.
 
